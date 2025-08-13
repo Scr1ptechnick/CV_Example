@@ -1,24 +1,23 @@
-# CV_Example
+# CV_sebastianavilamartinez
 # Hoja de Vida
 
-## Nombre Completo
-**Profesión:** _Tu profesión_
+## Sebastian Avila Martinez
+analista de sofware
 
 ## 📞 Contacto
-- **Teléfono:** +57 123 456 7890
-- **Email:** [correo@ejemplo.com](mailto:correo@ejemplo.com)
+- **Teléfono:** +57 3223669218
+- **Email:** (sebastianavilacmbs7b@gmail.com)
 - **LinkedIn:** [linkedin.com/in/tuusuario](https://linkedin.com/in/tuusuario)
 
 ## 🏢 Experiencia Laboral
-### **Empresa XYZ** _(2020 - Actualidad)_
-- Puesto ocupado y descripción breve.
+### **2025- Actualidad)_
+- trabaje vendiendo tenis en galerias
 
-### **Empresa ABC** _(2018 - 2020)_
-- Puesto ocupado y descripción breve.
-
+### **sena _(2025)_
+- analsis y desarrollo de sofware
 ## 🎓 Educación
-### **Universidad Ejemplo** _(2014 - 2018)_
-- Título obtenido.
+### **bachliller academico** _(2014 - 2018)_
+- colegio monseñor bernardo sanchez
 
 ## 💡 Habilidades
 - **Habilidad 1**
