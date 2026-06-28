@@ -17,7 +17,6 @@
 ## 🎓 Educación
 ### **Servicio Nacional de Aprendizaje (SENA)** _(2026 - En curso)_
 - Tecnólogo en Análisis y Desarrollo de Software (ADSO).
-- Número de Ficha: **3466002**.
 
 ### **Formación Técnica Inicial**
 - Técnica en Sistemas (Educación Media y SENA).
