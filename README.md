@@ -26,7 +26,7 @@
 - **Aplicación de la Calidad del Software en el Proceso de Desarrollo** — _SENA_
 
 ## 💡 Habilidades
-- **Lenguajes de programación:** Python, JavaScript, C++.
+- **Lenguajes de programación:** Python, JavaScript.
 - **Áreas técnicas:** Soporte y mantenimiento de sistemas, metodologías de calidad de software.
 - **Uso de herramientas:** Optimización y generación de código asistido por Inteligencia Artificial.
 
