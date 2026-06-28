@@ -1,72 +1,35 @@
-# CV_Example
 # Hoja de Vida
 
-## Nombre Completo
-**Profesión:** _Tu profesión_
+## Valentina Carrillo Ramirez
+**Profesión:** _Técnica en Sistemas | Aprendiz en Análisis y Desarrollo de Software (SENA)_
 
 ## 📞 Contacto
-- **Teléfono:** +57 123 456 7890
-- **Email:** [correo@ejemplo.com](mailto:correo@ejemplo.com)
-- **LinkedIn:** [linkedin.com/in/tuusuario](https://linkedin.com/in/tuusuario)
+- **Email:** [carrillerava@gmail.com](mailto:carrillerava@gmail.com)
+- **LinkedIn:** [linkedin.com/in/valen-carrillo-878658212](https://linkedin.com/in/valen-carrillo-878658212)
+- **X (Twitter):** [x.com/Melianova_creat](https://x.com/Melianova_creat)
+- **Ubicación:** Zipaquirá, Cundinamarca, Colombia
 
 ## 🏢 Experiencia Laboral
-### **Empresa XYZ** _(2020 - Actualidad)_
-- Puesto ocupado y descripción breve.
-
-### **Empresa ABC** _(2018 - 2020)_
-- Puesto ocupado y descripción breve.
+### **Trabajo Independiente** _(Actualidad)_
+- Trabajo remoto enfocado en el aprendizaje autónomo de lenguajes de programación (Python, JavaScript, C++).
+- Desarrollo y diseño de **"UMBRAL SOFT"**, una aplicación web orientada a la gestión de citas y servicios estéticos independientes.
 
 ## 🎓 Educación
-### **Universidad Ejemplo** _(2014 - 2018)_
-- Título obtenido.
+### **Servicio Nacional de Aprendizaje (SENA)** _(2026 - En curso)_
+- Tecnólogo en Análisis y Desarrollo de Software (ADSO).
+- Número de Ficha: **3466002**.
+
+### **Formación Técnica Inicial**
+- Técnica en Sistemas (Educación Media y SENA).
+
+## 💡 Cursos Complementarios
+- **Generación de Códigos de Software con Inteligencia Artificial** — _SENA_
+- **Aplicación de la Calidad del Software en el Proceso de Desarrollo** — _SENA_
 
 ## 💡 Habilidades
-- **Habilidad 1**
-- **Habilidad 2**
-- **Habilidad 3**
-
----
-
-## 🎨 Formatos y Fuentes Disponibles
-
-### **Negrita:**
-- `**Texto en negrita**` → **Texto en negrita**
-
-### **Cursiva:**
-- `*Texto en cursiva*` → *Texto en cursiva*
-- `_Texto en cursiva_` → _Texto en cursiva_
-
-### **Combinado:**
-- `***Texto en negrita y cursiva***` → ***Texto en negrita y cursiva***
-
-### **Encabezados:**
-- `# Encabezado 1`
-- `## Encabezado 2`
-- `### Encabezado 3`
-
-### **Citas:**
-> Esto es una cita
-
-### **Código:**
-- `` `código en línea` `` → `código en línea`
-- ```
-  Código en bloque
-  ```
-
-### **Listas:**
-- `- Elemento de lista`
-- `1. Elemento numerado`
-
-### **Enlaces:**
-- `[Texto del enlace](https://ejemplo.com)` → [Texto del enlace](https://ejemplo.com)
-
-### **Imágenes:**
-- `![Texto alternativo](https://ejemplo.com/imagen.jpg)`
-
-### **Tablas:**
-| Encabezado 1 | Encabezado 2 |
-|-------------|-------------|
-| Dato 1     | Dato 2      |
+- **Lenguajes de programación:** Python, JavaScript, C++.
+- **Áreas técnicas:** Soporte y mantenimiento de sistemas, metodologías de calidad de software.
+- **Uso de herramientas:** Optimización y generación de código asistido por Inteligencia Artificial.
 
 ---
 
