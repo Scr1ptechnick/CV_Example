@@ -11,7 +11,7 @@
 
 ## 🏢 Experiencia Laboral
 ### **Trabajo Independiente** _(Actualidad)_
-- Trabajo remoto enfocado en el aprendizaje autónomo de lenguajes de programación (Python, JavaScript, C++).
+- Trabajo remoto enfocado en el aprendizaje autónomo de lenguajes de programación (Python, JavaScript, ).
 - Desarrollo y diseño de **"UMBRAL SOFT"**, una aplicación web orientada a la gestión de citas y servicios estéticos independientes.
 
 ## 🎓 Educación
